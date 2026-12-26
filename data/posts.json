@@ -1,5 +1,33 @@
 [
   {
+    "id": "9410d9d6-e84f-43e1-9163-18a82be3d8d4",
+    "slug": "army2-245-dowload-truc-tiep-ban-co-ban-phu-hop-ae-thich-don-gian",
+    "title": "Army2 245 Dowload Trực Tiếp [ Bản Cơ Bản Phù Hợp AE Thích Đơn Giản ]",
+    "category_id": "6f71c1a1-691f-4c43-bb35-a913de808f40",
+    "game": "Mobi Army 2",
+    "download_type": "upload",
+    "download_url": "",
+    "download_file_name": "Army245_PC (2) bản đơn giản.zip",
+    "download_file_size": 21755055,
+    "download_file_path": "downloads/army2-245-dowload-truc-tiep-ban-co-ban-phu-hop-ae-thich-don-gian/Army245_PC (2) bản đơn giản.zip",
+    "download_drive_id": "",
+    "download_mime": "application/x-zip-compressed",
+    "created_at": "2026-12-26T10:37:26.914Z",
+    "updated_at": "2026-12-26T10:37:26.914Z",
+    "icon": "mobiarmy",
+    "download_storage": "repo",
+    "download_external_url": "",
+    "download_release_asset_id": "",
+    "images": [
+      {
+        "file": "01.jpg",
+        "driveId": "1x6xtoJVwDHB_zxMRXlTOKBp6VgtAD2n9"
+      }
+    ],
+    "contentFiles": [],
+    "extraFiles": []
+  },
+  {
     "id": "8f86ec1f-3430-4ee9-aad3-892b3ece6777",
     "slug": "army-2-245-android-khong-auto-khoan-dat",
     "title": "Army 2 245 Android [ Bản Cơ Bản Không Phù Hợp AE Thích Đơn Giản ]",
